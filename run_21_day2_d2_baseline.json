@@ -1,0 +1,793 @@
+{
+ "team": 21,
+ "day": 2,
+ "tag": "d2_baseline",
+ "note": "Day 2 original kit defaults via SET, PLACE flash, KERNEL c",
+ "source": "board",
+ "valid": true,
+ "problems": [],
+ "hub_problems": [],
+ "created": "2026-12-19T04:10:32",
+ "kit": "2026-12-02",
+ "scene": {
+  "file": "scene_21_day2.npz",
+  "sha256_12": "4914ce2a74a3"
+ },
+ "info": {
+  "word_model": "ptq8",
+  "word_type": "int8",
+  "word_bits": 8,
+  "word_bytes": 43416,
+  "word_place": "flash",
+  "word_kernel": "c",
+  "gesture_model": "qat8",
+  "gesture_type": "int8",
+  "gesture_bits": 8,
+  "gesture_bytes": 41048,
+  "gesture_place": "flash",
+  "gesture_kernel": "c",
+  "espnn": "yes",
+  "cpu_mhz": 240,
+  "sram_free": 335276,
+  "sram_largest": 278516,
+  "psram_size": 8388608,
+  "psram_free": 8114448,
+  "word_hop": 10,
+  "word_thr": "0.800",
+  "word_need": 2,
+  "word_cool": "1.00",
+  "gest_hop": 10,
+  "gest_thr": "0.800",
+  "gest_need": 2,
+  "gest_cool": "2.00",
+  "awake": "6.00",
+  "gest_thr_wake": "-1.000",
+  "gest_need_wake": -1,
+  "gest_thr_urgent": "-1.000",
+  "gest_need_urgent": -1,
+  "gest_thr_dnd": "-1.000",
+  "gest_need_dnd": -1,
+  "gest_cool_per_class": 0,
+  "wake_sum": "0.000"
+ },
+ "settings": "SETTINGS word_hop=10 word_thr=0.800 word_need=2 word_cool=1.00 gest_hop=10 gest_thr=0.800 gest_need=2 gest_cool=2.00 awake=6.00 gest_thr_wake=-1.000 gest_need_wake=-1 gest_thr_urgent=-1.000 gest_need_urgent=-1 gest_thr_dnd=-1.000 gest_need_dnd=-1 gest_cool_per_class=0 wake_sum=0.000",
+ "speed": 1.0,
+ "seconds": 300.0,
+ "events": [
+  {
+   "t": 2.6,
+   "kind": "gesture",
+   "label": "knock",
+   "conf": 0.931,
+   "model_us": 4081,
+   "seq": 0,
+   "wall": 2.605
+  },
+  {
+   "t": 6.2,
+   "kind": "gesture",
+   "label": "circle",
+   "conf": 0.991,
+   "model_us": 4083,
+   "seq": 1,
+   "wall": 6.203
+  },
+  {
+   "t": 14.6,
+   "kind": "gesture",
+   "label": "knock",
+   "conf": 0.995,
+   "model_us": 4082,
+   "seq": 2,
+   "wall": 14.605
+  },
+  {
+   "t": 17.2,
+   "kind": "gesture",
+   "label": "circle",
+   "conf": 0.949,
+   "model_us": 4083,
+   "seq": 3,
+   "wall": 17.205
+  },
+  {
+   "t": 19.2,
+   "kind": "gesture",
+   "label": "circle",
+   "conf": 0.996,
+   "model_us": 4080,
+   "seq": 4,
+   "wall": 19.204
+  },
+  {
+   "t": 31.0,
+   "kind": "gesture",
+   "label": "wave",
+   "conf": 0.994,
+   "model_us": 4085,
+   "seq": 5,
+   "wall": 31.004
+  },
+  {
+   "t": 33.8,
+   "kind": "gesture",
+   "label": "shake",
+   "conf": 1.0,
+   "model_us": 4082,
+   "seq": 6,
+   "wall": 33.804
+  },
+  {
+   "t": 36.0,
+   "kind": "gesture",
+   "label": "knock",
+   "conf": 0.951,
+   "model_us": 4079,
+   "seq": 7,
+   "wall": 36.004
+  },
+  {
+   "t": 41.8,
+   "kind": "gesture",
+   "label": "knock",
+   "conf": 1.0,
+   "model_us": 4078,
+   "seq": 8,
+   "wall": 41.804
+  },
+  {
+   "t": 44.6,
+   "kind": "gesture",
+   "label": "shake",
+   "conf": 1.0,
+   "model_us": 4081,
+   "seq": 9,
+   "wall": 44.605
+  },
+  {
+   "t": 53.0,
+   "kind": "gesture",
+   "label": "wave",
+   "conf": 1.0,
+   "model_us": 4078,
+   "seq": 10,
+   "wall": 53.004
+  },
+  {
+   "t": 56.79,
+   "kind": "word",
+   "label": "go",
+   "conf": 0.907,
+   "model_us": 4316,
+   "seq": 11,
+   "wall": 56.8
+  },
+  {
+   "t": 65.199,
+   "kind": "gesture",
+   "label": "tilt",
+   "conf": 1.0,
+   "model_us": 4082,
+   "seq": 12,
+   "wall": 65.205
+  },
+  {
+   "t": 67.8,
+   "kind": "gesture",
+   "label": "shake",
+   "conf": 0.965,
+   "model_us": 4081,
+   "seq": 13,
+   "wall": 67.804
+  },
+  {
+   "t": 73.6,
+   "kind": "gesture",
+   "label": "wave",
+   "conf": 0.998,
+   "model_us": 4079,
+   "seq": 14,
+   "wall": 73.604
+  },
+  {
+   "t": 75.6,
+   "kind": "gesture",
+   "label": "wave",
+   "conf": 1.0,
+   "model_us": 4082,
+   "seq": 15,
+   "wall": 75.604
+  },
+  {
+   "t": 77.39,
+   "kind": "word",
+   "label": "go",
+   "conf": 0.985,
+   "model_us": 4317,
+   "seq": 16,
+   "wall": 77.4
+  },
+  {
+   "t": 85.8,
+   "kind": "gesture",
+   "label": "wave",
+   "conf": 1.0,
+   "model_us": 4082,
+   "seq": 17,
+   "wall": 85.804
+  },
+  {
+   "t": 89.39,
+   "kind": "word",
+   "label": "stop",
+   "conf": 0.954,
+   "model_us": 4322,
+   "seq": 18,
+   "wall": 89.399
+  },
+  {
+   "t": 97.59,
+   "kind": "word",
+   "label": "go",
+   "conf": 1.0,
+   "model_us": 4322,
+   "seq": 19,
+   "wall": 97.6
+  },
+  {
+   "t": 107.8,
+   "kind": "gesture",
+   "label": "knock",
+   "conf": 0.802,
+   "model_us": 4081,
+   "seq": 20,
+   "wall": 107.804
+  },
+  {
+   "t": 109.99,
+   "kind": "word",
+   "label": "on",
+   "conf": 1.0,
+   "model_us": 4323,
+   "seq": 21,
+   "wall": 110.0
+  },
+  {
+   "t": 120.2,
+   "kind": "gesture",
+   "label": "knock",
+   "conf": 0.999,
+   "model_us": 4082,
+   "seq": 22,
+   "wall": 120.204
+  },
+  {
+   "t": 122.79,
+   "kind": "word",
+   "label": "go",
+   "conf": 0.983,
+   "model_us": 4317,
+   "seq": 23,
+   "wall": 122.799
+  },
+  {
+   "t": 132.4,
+   "kind": "gesture",
+   "label": "tilt",
+   "conf": 1.0,
+   "model_us": 4082,
+   "seq": 24,
+   "wall": 132.405
+  },
+  {
+   "t": 134.4,
+   "kind": "gesture",
+   "label": "shake",
+   "conf": 1.0,
+   "model_us": 4084,
+   "seq": 25,
+   "wall": 134.404
+  },
+  {
+   "t": 138.8,
+   "kind": "gesture",
+   "label": "wave",
+   "conf": 0.986,
+   "model_us": 4080,
+   "seq": 26,
+   "wall": 138.803
+  },
+  {
+   "t": 141.99,
+   "kind": "word",
+   "label": "go",
+   "conf": 0.969,
+   "model_us": 4321,
+   "seq": 27,
+   "wall": 142.002
+  },
+  {
+   "t": 152.4,
+   "kind": "gesture",
+   "label": "circle",
+   "conf": 1.0,
+   "model_us": 4083,
+   "seq": 28,
+   "wall": 152.404
+  },
+  {
+   "t": 159.39,
+   "kind": "word",
+   "label": "on",
+   "conf": 0.999,
+   "model_us": 4317,
+   "seq": 29,
+   "wall": 159.399
+  },
+  {
+   "t": 168.2,
+   "kind": "gesture",
+   "label": "wave",
+   "conf": 0.831,
+   "model_us": 4081,
+   "seq": 30,
+   "wall": 168.204
+  },
+  {
+   "t": 170.2,
+   "kind": "gesture",
+   "label": "wave",
+   "conf": 0.941,
+   "model_us": 4080,
+   "seq": 31,
+   "wall": 170.205
+  },
+  {
+   "t": 179.39,
+   "kind": "word",
+   "label": "go",
+   "conf": 0.926,
+   "model_us": 4317,
+   "seq": 32,
+   "wall": 179.4
+  },
+  {
+   "t": 189.99,
+   "kind": "word",
+   "label": "go",
+   "conf": 0.967,
+   "model_us": 4316,
+   "seq": 33,
+   "wall": 189.999
+  },
+  {
+   "t": 197.0,
+   "kind": "gesture",
+   "label": "circle",
+   "conf": 0.835,
+   "model_us": 4077,
+   "seq": 34,
+   "wall": 197.005
+  },
+  {
+   "t": 200.0,
+   "kind": "gesture",
+   "label": "shake",
+   "conf": 0.948,
+   "model_us": 4079,
+   "seq": 35,
+   "wall": 200.005
+  },
+  {
+   "t": 210.2,
+   "kind": "gesture",
+   "label": "tilt",
+   "conf": 1.0,
+   "model_us": 4086,
+   "seq": 36,
+   "wall": 210.205
+  },
+  {
+   "t": 212.6,
+   "kind": "gesture",
+   "label": "circle",
+   "conf": 0.995,
+   "model_us": 4084,
+   "seq": 37,
+   "wall": 212.604
+  },
+  {
+   "t": 224.8,
+   "kind": "gesture",
+   "label": "wave",
+   "conf": 0.875,
+   "model_us": 4081,
+   "seq": 38,
+   "wall": 224.804
+  },
+  {
+   "t": 227.79,
+   "kind": "word",
+   "label": "stop",
+   "conf": 0.999,
+   "model_us": 4317,
+   "seq": 39,
+   "wall": 227.8
+  },
+  {
+   "t": 238.39,
+   "kind": "word",
+   "label": "off",
+   "conf": 0.999,
+   "model_us": 4323,
+   "seq": 40,
+   "wall": 238.399
+  },
+  {
+   "t": 243.4,
+   "kind": "gesture",
+   "label": "circle",
+   "conf": 0.957,
+   "model_us": 4078,
+   "seq": 41,
+   "wall": 243.404
+  },
+  {
+   "t": 246.4,
+   "kind": "gesture",
+   "label": "shake",
+   "conf": 1.0,
+   "model_us": 4083,
+   "seq": 42,
+   "wall": 246.405
+  },
+  {
+   "t": 248.4,
+   "kind": "gesture",
+   "label": "shake",
+   "conf": 1.0,
+   "model_us": 4085,
+   "seq": 43,
+   "wall": 248.405
+  },
+  {
+   "t": 256.2,
+   "kind": "gesture",
+   "label": "wave",
+   "conf": 0.956,
+   "model_us": 4081,
+   "seq": 44,
+   "wall": 256.204
+  },
+  {
+   "t": 259.59,
+   "kind": "word",
+   "label": "stop",
+   "conf": 0.988,
+   "model_us": 4316,
+   "seq": 45,
+   "wall": 259.599
+  },
+  {
+   "t": 267.6,
+   "kind": "gesture",
+   "label": "wave",
+   "conf": 1.0,
+   "model_us": 4081,
+   "seq": 46,
+   "wall": 267.604
+  },
+  {
+   "t": 271.19,
+   "kind": "word",
+   "label": "on",
+   "conf": 1.0,
+   "model_us": 4322,
+   "seq": 47,
+   "wall": 271.2
+  },
+  {
+   "t": 279.0,
+   "kind": "gesture",
+   "label": "knock",
+   "conf": 0.827,
+   "model_us": 4080,
+   "seq": 48,
+   "wall": 279.005
+  },
+  {
+   "t": 281.4,
+   "kind": "gesture",
+   "label": "circle",
+   "conf": 0.992,
+   "model_us": 4083,
+   "seq": 49,
+   "wall": 281.404
+  }
+ ],
+ "actions": [
+  {
+   "t": 2.6,
+   "action": "visitor",
+   "cause": "gesture:knock",
+   "seq": 0,
+   "wall": 2.605
+  },
+  {
+   "t": 6.2,
+   "action": "message",
+   "cause": "gesture:circle",
+   "seq": 1,
+   "wall": 6.203
+  },
+  {
+   "t": 14.6,
+   "action": "visitor",
+   "cause": "gesture:knock",
+   "seq": 2,
+   "wall": 14.605
+  },
+  {
+   "t": 17.2,
+   "action": "message",
+   "cause": "gesture:circle",
+   "seq": 3,
+   "wall": 17.205
+  },
+  {
+   "t": 31.0,
+   "action": "visitor",
+   "cause": "gesture:wave",
+   "seq": 4,
+   "wall": 31.005
+  },
+  {
+   "t": 33.8,
+   "action": "urgent",
+   "cause": "gesture:shake",
+   "seq": 5,
+   "wall": 33.804
+  },
+  {
+   "t": 36.0,
+   "action": "visitor",
+   "cause": "gesture:knock",
+   "seq": 6,
+   "wall": 36.004
+  },
+  {
+   "t": 41.8,
+   "action": "visitor",
+   "cause": "gesture:knock",
+   "seq": 7,
+   "wall": 41.804
+  },
+  {
+   "t": 44.6,
+   "action": "urgent",
+   "cause": "gesture:shake",
+   "seq": 8,
+   "wall": 44.605
+  },
+  {
+   "t": 53.0,
+   "action": "visitor",
+   "cause": "gesture:wave",
+   "seq": 9,
+   "wall": 53.004
+  },
+  {
+   "t": 56.79,
+   "action": "ring",
+   "cause": "word:go",
+   "seq": 10,
+   "wall": 56.8
+  },
+  {
+   "t": 65.199,
+   "action": "dnd",
+   "cause": "gesture:tilt",
+   "seq": 11,
+   "wall": 65.205
+  },
+  {
+   "t": 73.6,
+   "action": "visitor",
+   "cause": "gesture:wave",
+   "seq": 12,
+   "wall": 73.604
+  },
+  {
+   "t": 75.6,
+   "action": "visitor",
+   "cause": "gesture:wave",
+   "seq": 13,
+   "wall": 75.604
+  },
+  {
+   "t": 77.39,
+   "action": "ring",
+   "cause": "word:go",
+   "seq": 14,
+   "wall": 77.4
+  },
+  {
+   "t": 85.8,
+   "action": "visitor",
+   "cause": "gesture:wave",
+   "seq": 15,
+   "wall": 85.804
+  },
+  {
+   "t": 89.39,
+   "action": "cancel",
+   "cause": "word:stop",
+   "seq": 16,
+   "wall": 89.4
+  },
+  {
+   "t": 107.8,
+   "action": "visitor",
+   "cause": "gesture:knock",
+   "seq": 17,
+   "wall": 107.804
+  },
+  {
+   "t": 109.99,
+   "action": "message",
+   "cause": "word:on",
+   "seq": 18,
+   "wall": 110.0
+  },
+  {
+   "t": 120.2,
+   "action": "visitor",
+   "cause": "gesture:knock",
+   "seq": 19,
+   "wall": 120.204
+  },
+  {
+   "t": 122.79,
+   "action": "ring",
+   "cause": "word:go",
+   "seq": 20,
+   "wall": 122.799
+  },
+  {
+   "t": 132.4,
+   "action": "dnd",
+   "cause": "gesture:tilt",
+   "seq": 21,
+   "wall": 132.405
+  },
+  {
+   "t": 138.8,
+   "action": "visitor",
+   "cause": "gesture:wave",
+   "seq": 22,
+   "wall": 138.804
+  },
+  {
+   "t": 141.99,
+   "action": "ring",
+   "cause": "word:go",
+   "seq": 23,
+   "wall": 142.002
+  },
+  {
+   "t": 168.2,
+   "action": "visitor",
+   "cause": "gesture:wave",
+   "seq": 24,
+   "wall": 168.204
+  },
+  {
+   "t": 170.2,
+   "action": "visitor",
+   "cause": "gesture:wave",
+   "seq": 25,
+   "wall": 170.205
+  },
+  {
+   "t": 210.2,
+   "action": "dnd",
+   "cause": "gesture:tilt",
+   "seq": 26,
+   "wall": 210.205
+  },
+  {
+   "t": 224.8,
+   "action": "visitor",
+   "cause": "gesture:wave",
+   "seq": 27,
+   "wall": 224.804
+  },
+  {
+   "t": 227.79,
+   "action": "cancel",
+   "cause": "word:stop",
+   "seq": 28,
+   "wall": 227.8
+  },
+  {
+   "t": 256.2,
+   "action": "visitor",
+   "cause": "gesture:wave",
+   "seq": 29,
+   "wall": 256.204
+  },
+  {
+   "t": 259.59,
+   "action": "cancel",
+   "cause": "word:stop",
+   "seq": 30,
+   "wall": 259.599
+  },
+  {
+   "t": 267.6,
+   "action": "visitor",
+   "cause": "gesture:wave",
+   "seq": 31,
+   "wall": 267.604
+  },
+  {
+   "t": 271.19,
+   "action": "message",
+   "cause": "word:on",
+   "seq": 32,
+   "wall": 271.2
+  },
+  {
+   "t": 279.0,
+   "action": "visitor",
+   "cause": "gesture:knock",
+   "seq": 33,
+   "wall": 279.005
+  },
+  {
+   "t": 281.4,
+   "action": "message",
+   "cause": "gesture:circle",
+   "seq": 34,
+   "wall": 281.404
+  }
+ ],
+ "hub_replies": [],
+ "summary": {
+  "why": "end",
+  "audio_samples": 4800000,
+  "imu_samples": 15000,
+  "frames_ok": 30001,
+  "bad_crc": 0,
+  "bad_len": 0,
+  "missing_frames": 0,
+  "feat_frames": 14999,
+  "feat_avg_us": 1777,
+  "feat_max_us": 1960,
+  "feat_total_us": 26662026,
+  "word_runs": 1496,
+  "word_avg_us": 4317,
+  "word_max_us": 4368,
+  "word_total_us": 6458511,
+  "gest_runs": 1491,
+  "gest_avg_us": 4077,
+  "gest_max_us": 4096,
+  "gest_total_us": 6080093,
+  "detect_total_us": 5878,
+  "detect_max_us": 14,
+  "send_total_us": 3734,
+  "busy_total_us": 48887665,
+  "events": 50,
+  "actions": 35,
+  "bytes_in": 10170013,
+  "bytes_out": 2050,
+  "wall_ms": 300009
+ },
+ "laptop": {
+  "bytes_sent": 10170000,
+  "wall_s": 300.0,
+  "late_max_s": 0.0,
+  "frames_dropped_from_board": 0,
+  "resyncs": 0
+ }
+}

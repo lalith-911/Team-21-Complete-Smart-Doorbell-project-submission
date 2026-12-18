@@ -1,0 +1,20 @@
+{
+  "team": 21,
+  "word_model": "model_word.npz (int8, ptq8, 8-bit)",
+  "gesture_model": "model_gesture.npz (int8, qat8, 8-bit)",
+  "settings": {
+    "word_hop": 5,
+    "word_thr": 0.8,
+    "word_need": 3,
+    "word_cool": 1.0,
+    "gest_hop": 15,
+    "gest_thr": 0.8,
+    "gest_need": 2,
+    "gest_cool": 3.0,
+    "awake": 6.0,
+    "wake_sum": 1.3
+  },
+  "set_command": "SET word_hop=5 word_thr=0.8 word_need=3 word_cool=1.0 gest_hop=15 gest_thr=0.8 gest_need=2 gest_cool=3.0 awake=6.0 wake_sum=1.3",
+  "persists_across_reboot": false,
+  "persistence_note": "Settings S in door_logic.h lives in RAM only. Pass --set ... to play_scene.py after any reboot, or hardcode defaults in doorbell_system/door_logic.h and re-upload."
+}

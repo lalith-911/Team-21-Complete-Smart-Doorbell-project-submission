@@ -1,0 +1,192 @@
+{
+ "word": {
+  "true": 13,
+  "found": 16,
+  "correct": 13,
+  "missed": 0,
+  "false": 3,
+  "recall": 1.0,
+  "precision": 0.812,
+  "latency_avg_s": 0.515,
+  "missed_list": [],
+  "false_list": [
+   [
+    140.59,
+    "go"
+   ],
+   [
+    283.59,
+    "go"
+   ],
+   [
+    284.59,
+    "on"
+   ]
+  ]
+ },
+ "gesture": {
+  "true": 29,
+  "found": 34,
+  "correct": 25,
+  "missed": 4,
+  "false": 9,
+  "recall": 0.862,
+  "precision": 0.735,
+  "latency_avg_s": 0.569,
+  "missed_list": [
+   [
+    14.751,
+    "knock"
+   ],
+   [
+    158.358,
+    "knock"
+   ],
+   [
+    189.714,
+    "knock"
+   ],
+   [
+    227.258,
+    "tilt"
+   ]
+  ],
+  "false_list": [
+   [
+    20.6,
+    "circle"
+   ],
+   [
+    53.2,
+    "wave"
+   ],
+   [
+    112.2,
+    "wave"
+   ],
+   [
+    151.8,
+    "circle"
+   ],
+   [
+    159.2,
+    "shake"
+   ],
+   [
+    163.6,
+    "circle"
+   ],
+   [
+    227.4,
+    "knock"
+   ],
+   [
+    229.4,
+    "shake"
+   ],
+   [
+    236.4,
+    "knock"
+   ]
+  ]
+ },
+ "actions": {
+  "true": 39,
+  "taken": 38,
+  "correct": 32,
+  "missed": 7,
+  "false": 6,
+  "recall": 0.821,
+  "precision": 0.842,
+  "latency_avg_s": 0.577,
+  "per_action": {
+   "cancel": {
+    "true": 2,
+    "correct": 2,
+    "false": 0
+   },
+   "dnd": {
+    "true": 2,
+    "correct": 1,
+    "false": 0
+   },
+   "message": {
+    "true": 8,
+    "correct": 7,
+    "false": 1
+   },
+   "ring": {
+    "true": 4,
+    "correct": 3,
+    "false": 0
+   },
+   "urgent": {
+    "true": 4,
+    "correct": 3,
+    "false": 1
+   },
+   "visitor": {
+    "true": 19,
+    "correct": 16,
+    "false": 4
+   }
+  },
+  "missed_list": [
+   [
+    14.751,
+    "visitor"
+   ],
+   [
+    18.557,
+    "message"
+   ],
+   [
+    158.358,
+    "visitor"
+   ],
+   [
+    161.377,
+    "urgent"
+   ],
+   [
+    189.714,
+    "visitor"
+   ],
+   [
+    192.763,
+    "ring"
+   ],
+   [
+    227.258,
+    "dnd"
+   ]
+  ],
+  "false_list": [
+   [
+    53.2,
+    "visitor"
+   ],
+   [
+    112.2,
+    "visitor"
+   ],
+   [
+    227.4,
+    "visitor"
+   ],
+   [
+    229.4,
+    "urgent"
+   ],
+   [
+    236.4,
+    "visitor"
+   ],
+   [
+    241.59,
+    "message"
+   ]
+  ]
+ },
+ "false_wakes_per_hour": 48.0
+}

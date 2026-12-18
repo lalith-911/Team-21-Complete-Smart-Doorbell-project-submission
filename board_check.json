@@ -1,0 +1,343 @@
+{
+ "info": {
+  "word_model": "ptq8",
+  "word_type": "int8",
+  "word_bits": 8,
+  "word_bytes": 43416,
+  "word_place": "flash",
+  "word_kernel": "c",
+  "gesture_model": "qat8",
+  "gesture_type": "int8",
+  "gesture_bits": 8,
+  "gesture_bytes": 41048,
+  "gesture_place": "flash",
+  "gesture_kernel": "c",
+  "espnn": "yes",
+  "cpu_mhz": 240,
+  "sram_free": 335276,
+  "sram_largest": 278516,
+  "psram_size": 8388608,
+  "psram_free": 8114448,
+  "word_hop": 5,
+  "word_thr": "0.800",
+  "word_need": 3,
+  "word_cool": "1.00",
+  "gest_hop": 15,
+  "gest_thr": "0.800",
+  "gest_need": 2,
+  "gest_cool": "3.00",
+  "awake": "6.00",
+  "gest_thr_wake": "-1.000",
+  "gest_need_wake": -1,
+  "gest_thr_urgent": "-1.000",
+  "gest_need_urgent": -1,
+  "gest_thr_dnd": "-1.000",
+  "gest_need_dnd": -1,
+  "gest_cool_per_class": 0,
+  "wake_sum": "1.300"
+ },
+ "settings": "SETTINGS word_hop=5 word_thr=0.800 word_need=3 word_cool=1.00 gest_hop=15 gest_thr=0.800 gest_need=2 gest_cool=3.00 awake=6.00 gest_thr_wake=-1.000 gest_need_wake=-1 gest_thr_urgent=-1.000 gest_need_urgent=-1 gest_thr_dnd=-1.000 gest_need_dnd=-1 gest_cool_per_class=0 wake_sum=1.300",
+ "bench": [
+  {
+   "model": "word",
+   "place": "flash",
+   "kernel": "c",
+   "warm": {
+    "avg_us": 4314.51,
+    "min_us": 4312,
+    "max_us": 4319
+   },
+   "cold": {
+    "avg_us": 4321.43,
+    "min_us": 4319,
+    "max_us": 4325
+   },
+   "error": null
+  },
+  {
+   "model": "word",
+   "place": "flash",
+   "kernel": "ansi",
+   "warm": {
+    "avg_us": 3044.34,
+    "min_us": 3043,
+    "max_us": 3049
+   },
+   "cold": {
+    "avg_us": 3050.91,
+    "min_us": 3050,
+    "max_us": 3055
+   },
+   "error": null
+  },
+  {
+   "model": "word",
+   "place": "flash",
+   "kernel": "simd",
+   "warm": {
+    "avg_us": 2228.04,
+    "min_us": 2225,
+    "max_us": 2233
+   },
+   "cold": {
+    "avg_us": 2234.2,
+    "min_us": 2232,
+    "max_us": 2239
+   },
+   "error": null
+  },
+  {
+   "model": "word",
+   "place": "sram",
+   "kernel": "c",
+   "warm": {
+    "avg_us": 3645.65,
+    "min_us": 3642,
+    "max_us": 3648
+   },
+   "cold": {
+    "avg_us": 3654.97,
+    "min_us": 3652,
+    "max_us": 3657
+   },
+   "error": null
+  },
+  {
+   "model": "word",
+   "place": "sram",
+   "kernel": "ansi",
+   "warm": {
+    "avg_us": 2380.28,
+    "min_us": 2378,
+    "max_us": 2384
+   },
+   "cold": {
+    "avg_us": 2389.11,
+    "min_us": 2387,
+    "max_us": 2392
+   },
+   "error": null
+  },
+  {
+   "model": "word",
+   "place": "sram",
+   "kernel": "simd",
+   "warm": {
+    "avg_us": 688.22,
+    "min_us": 685,
+    "max_us": 691
+   },
+   "cold": {
+    "avg_us": 697.05,
+    "min_us": 694,
+    "max_us": 699
+   },
+   "error": null
+  },
+  {
+   "model": "word",
+   "place": "psram",
+   "kernel": "c",
+   "warm": {
+    "avg_us": 4125.03,
+    "min_us": 4122,
+    "max_us": 4130
+   },
+   "cold": {
+    "avg_us": 4131.23,
+    "min_us": 4130,
+    "max_us": 4136
+   },
+   "error": null
+  },
+  {
+   "model": "word",
+   "place": "psram",
+   "kernel": "ansi",
+   "warm": {
+    "avg_us": 2853.73,
+    "min_us": 2850,
+    "max_us": 2855
+   },
+   "cold": {
+    "avg_us": 2857.2,
+    "min_us": 2853,
+    "max_us": 2859
+   },
+   "error": null
+  },
+  {
+   "model": "word",
+   "place": "psram",
+   "kernel": "simd",
+   "warm": {
+    "avg_us": 1361.85,
+    "min_us": 1359,
+    "max_us": 1366
+   },
+   "cold": {
+    "avg_us": 1366.74,
+    "min_us": 1364,
+    "max_us": 1370
+   },
+   "error": null
+  },
+  {
+   "model": "gesture",
+   "place": "flash",
+   "kernel": "c",
+   "warm": {
+    "avg_us": 4064.03,
+    "min_us": 4062,
+    "max_us": 4070
+   },
+   "cold": {
+    "avg_us": 4067.75,
+    "min_us": 4066,
+    "max_us": 4072
+   },
+   "error": null
+  },
+  {
+   "model": "gesture",
+   "place": "flash",
+   "kernel": "ansi",
+   "warm": {
+    "avg_us": 2854.15,
+    "min_us": 2850,
+    "max_us": 2856
+   },
+   "cold": {
+    "avg_us": 2858.58,
+    "min_us": 2854,
+    "max_us": 2860
+   },
+   "error": null
+  },
+  {
+   "model": "gesture",
+   "place": "flash",
+   "kernel": "simd",
+   "warm": {
+    "avg_us": 2086.92,
+    "min_us": 2084,
+    "max_us": 2093
+   },
+   "cold": {
+    "avg_us": 2103.63,
+    "min_us": 2102,
+    "max_us": 2109
+   },
+   "error": null
+  },
+  {
+   "model": "gesture",
+   "place": "sram",
+   "kernel": "c",
+   "warm": {
+    "avg_us": 3424.52,
+    "min_us": 3422,
+    "max_us": 3428
+   },
+   "cold": {
+    "avg_us": 3431.96,
+    "min_us": 3429,
+    "max_us": 3435
+   },
+   "error": null
+  },
+  {
+   "model": "gesture",
+   "place": "sram",
+   "kernel": "ansi",
+   "warm": {
+    "avg_us": 2229.32,
+    "min_us": 2228,
+    "max_us": 2233
+   },
+   "cold": {
+    "avg_us": 2235.89,
+    "min_us": 2234,
+    "max_us": 2240
+   },
+   "error": null
+  },
+  {
+   "model": "gesture",
+   "place": "sram",
+   "kernel": "simd",
+   "warm": {
+    "avg_us": 622.99,
+    "min_us": 620,
+    "max_us": 626
+   },
+   "cold": {
+    "avg_us": 629.53,
+    "min_us": 626,
+    "max_us": 632
+   },
+   "error": null
+  },
+  {
+   "model": "gesture",
+   "place": "psram",
+   "kernel": "c",
+   "warm": {
+    "avg_us": 3876.62,
+    "min_us": 3869,
+    "max_us": 3879
+   },
+   "cold": {
+    "avg_us": 3884.05,
+    "min_us": 3880,
+    "max_us": 3885
+   },
+   "error": null
+  },
+  {
+   "model": "gesture",
+   "place": "psram",
+   "kernel": "ansi",
+   "warm": {
+    "avg_us": 2675.8,
+    "min_us": 2672,
+    "max_us": 2678
+   },
+   "cold": {
+    "avg_us": 2679.02,
+    "min_us": 2675,
+    "max_us": 2681
+   },
+   "error": null
+  },
+  {
+   "model": "gesture",
+   "place": "psram",
+   "kernel": "simd",
+   "warm": {
+    "avg_us": 1257.32,
+    "min_us": 1255,
+    "max_us": 1261
+   },
+   "cold": {
+    "avg_us": 1266.35,
+    "min_us": 1264,
+    "max_us": 1270
+   },
+   "error": null
+  }
+ ],
+ "placement_errors": [],
+ "stress": [
+  {
+   "run": 1,
+   "valid": true,
+   "tail": ": waiting for data)\nbytes: 10,170,013 into the board, 1,928 out of it\nword     recall 1.00 (13/13)  precision 0.81  missed 0  false 3  avg delay 0.454 s\ngesture  recall 0.97 (28/29)  precision 1.00  missed 1  false 0  avg delay 0.798 s\nACTIONS  recall 0.95 (37/39)  precision 1.00  missed 2  wrong/extra 0  avg delay 0.713 s  false wake-ups per streamed hour 0.0\n   cancel   2/2 correct, 0 false\n   dnd      2/2 correct, 0 false\n   message  8/8 correct, 0 false\n   ring     3/4 correct, 0 false\n   urgent   4/4 correct, 0 false\n   visitor  18/19 correct, 0 false\nVALID run, saved run_21_stress1.json\n"
+  },
+  {
+   "run": 2,
+   "valid": true,
+   "tail": ": waiting for data)\nbytes: 10,170,013 into the board, 1,928 out of it\nword     recall 1.00 (13/13)  precision 0.81  missed 0  false 3  avg delay 0.454 s\ngesture  recall 0.97 (28/29)  precision 1.00  missed 1  false 0  avg delay 0.798 s\nACTIONS  recall 0.95 (37/39)  precision 1.00  missed 2  wrong/extra 0  avg delay 0.713 s  false wake-ups per streamed hour 0.0\n   cancel   2/2 correct, 0 false\n   dnd      2/2 correct, 0 false\n   message  8/8 correct, 0 false\n   ring     3/4 correct, 0 false\n   urgent   4/4 correct, 0 false\n   visitor  18/19 correct, 0 false\nVALID run, saved run_21_stress2.json\n"
+  }
+ ]
+}
